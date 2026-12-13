@@ -1,89 +1,89 @@
-{
-  "name": "apna-khata-pc",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Apna Khata — Retail Accounting for Indian Kirana & Small Retail",
-  "author": "Apna Khata Team",
-  "main": "electron/main.cjs",
-  "type": "module",
-  "scripts": {
-    "dev": "vite --port=3001 --host=0.0.0.0",
-    "build": "vite build",
-    "preview": "vite preview --port=3001",
-    "clean": "rm -rf dist release server.js",
-    "lint": "tsc --noEmit",
-    "electron:dev": "concurrently -k \"vite --port=3001\" \"wait-on tcp:3001 && electron .\"",
-    "dist:win": "vite build && electron-builder --win"
-  },
-  "build": {
-    "appId": "com.clerisys.apnakhata.pc",
-    "productName": "Apna Khata",
-    "directories": {
-      "output": "release"
-    },
-    "files": [
-      "dist/**/*",
-      "electron/**/*",
-      "build/icon.png",
-      "package.json"
-    ],
-    "win": {
-      "target": "nsis",
-      "icon": "build/icon.ico"
-    },
-    "nsis": {
-      "oneClick": false,
-      "allowToChangeInstallationDirectory": true,
-      "createDesktopShortcut": "always",
-      "createStartMenuShortcut": true,
-      "shortcutName": "Apna Khata",
-      "installerIcon": "build/icon.ico",
-      "uninstallerIcon": "build/icon.ico",
-      "installerHeaderIcon": "build/icon.ico"
-    },
-    "publish": [
-      {
-        "provider": "github",
-        "owner": "Clerisys-Solution",
-        "repo": "apna-khata-release",
-        "releaseType": "release"
-      }
-    ]
-  },
-  "dependencies": {
-    "@google/genai": "^2.4.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/qrcode": "^1.5.6",
-    "@vitejs/plugin-react": "^6.1.1",
-    "canvas-confetti": "^1.9.4",
-    "dotenv": "^17.2.3",
-    "electron-updater": "^6.8.11",
-    "express": "^4.21.2",
-    "jspdf": "^4.2.1",
-    "jspdf-autotable": "^5.0.9",
-    "lucide-react": "^0.546.0",
-    "motion": "^12.23.24",
-    "qrcode": "^1.5.4",
-    "react": "^19.0.1",
-    "react-dom": "^19.0.1",
-    "react-is": "^19.3.1",
-    "recharts": "^3.10.1",
-    "vite": "^8.3.0"
-  },
-  "devDependencies": {
-    "@types/canvas-confetti": "^1.9.0",
-    "@types/express": "^4.17.21",
-    "@types/node": "^22.14.0",
-    "@types/react": "^19.3.0",
-    "@types/react-dom": "^19.3.0",
-    "autoprefixer": "^10.4.21",
-    "concurrently": "^10.0.7",
-    "electron": "^45.3.2",
-    "electron-builder": "^26.18.0",
-    "esbuild": "^0.25.0",
-    "tailwindcss": "^4.3.3",
-    "tsx": "^4.21.0",
-    "typescript": "^7.0.2",
-    "wait-on": "^9.5.1"
-  }
+﻿{
+    "name":  "apna-khata-pc",
+    "private":  true,
+    "version":  "1.0.0",
+    "description":  "Apna Khata â€” Retail Accounting for Indian Kirana \u0026 Small Retail",
+    "author":  "Apna Khata Team",
+    "main":  "electron/main.cjs",
+    "type":  "module",
+    "scripts":  {
+                    "dev":  "vite --port=3001 --host=0.0.0.0",
+                    "build":  "vite build",
+                    "preview":  "vite preview --port=3001",
+                    "clean":  "rm -rf dist release server.js",
+                    "lint":  "tsc --noEmit",
+                    "electron:dev":  "concurrently -k \"vite --port=3001\" \"wait-on tcp:3001 \u0026\u0026 electron .\"",
+                    "dist:win":  "vite build \u0026\u0026 electron-builder --win"
+                },
+    "build":  {
+                  "appId":  "com.clerisys.apnakhata.pc",
+                  "productName":  "Apna Khata",
+                  "directories":  {
+                                      "output":  "release"
+                                  },
+                  "files":  [
+                                "dist/**/*",
+                                "electron/**/*",
+                                "build/icon.png",
+                                "package.json"
+                            ],
+                  "win":  {
+                              "target":  "nsis",
+                              "icon":  "build/icon.ico"
+                          },
+                  "nsis":  {
+                               "oneClick":  false,
+                               "allowToChangeInstallationDirectory":  true,
+                               "createDesktopShortcut":  "always",
+                               "createStartMenuShortcut":  true,
+                               "shortcutName":  "Apna Khata",
+                               "installerIcon":  "build/icon.ico",
+                               "uninstallerIcon":  "build/icon.ico",
+                               "installerHeaderIcon":  "build/icon.ico"
+                           },
+                  "publish":  [
+                                  {
+                                      "provider":  "github",
+                                      "owner":  "Clerisys-Solution",
+                                      "repo":  "apna-khata-release",
+                                      "releaseType":  "release"
+                                  }
+                              ]
+              },
+    "dependencies":  {
+                         "@google/genai":  "^2.4.0",
+                         "@tailwindcss/vite":  "^4.3.3",
+                         "@types/qrcode":  "^1.5.6",
+                         "@vitejs/plugin-react":  "^6.1.1",
+                         "canvas-confetti":  "^1.9.4",
+                         "dotenv":  "^17.2.3",
+                         "electron-updater":  "^6.8.11",
+                         "express":  "^4.21.2",
+                         "jspdf":  "^4.2.1",
+                         "jspdf-autotable":  "^5.0.9",
+                         "lucide-react":  "^0.546.0",
+                         "motion":  "^12.23.24",
+                         "qrcode":  "^1.5.4",
+                         "react":  "^19.0.1",
+                         "react-dom":  "^19.0.1",
+                         "react-is":  "^19.3.1",
+                         "recharts":  "^3.10.1",
+                         "vite":  "^8.3.0"
+                     },
+    "devDependencies":  {
+                            "@types/canvas-confetti":  "^1.9.0",
+                            "@types/express":  "^4.17.21",
+                            "@types/node":  "^22.14.0",
+                            "@types/react":  "^19.3.0",
+                            "@types/react-dom":  "^19.3.0",
+                            "autoprefixer":  "^10.4.21",
+                            "concurrently":  "^10.0.7",
+                            "electron":  "^45.3.2",
+                            "electron-builder":  "^26.18.0",
+                            "esbuild":  "^0.25.0",
+                            "tailwindcss":  "^4.3.3",
+                            "tsx":  "^4.21.0",
+                            "typescript":  "^7.0.2",
+                            "wait-on":  "^9.5.1"
+                        }
 }

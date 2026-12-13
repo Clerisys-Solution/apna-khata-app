@@ -1,4 +1,4 @@
-import { Capacitor } from '@capacitor/core';
+﻿import { Capacitor } from '@capacitor/core';
 
 export const APP_VERSION = '1.0.0';
 
@@ -57,3 +57,4 @@ export class UpdateService {
     return 0;
   }
 }
+
