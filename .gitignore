@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+release/
+Mobile App/
+PC App/
+.gradle/
+**/build/
+**/gradle/wrapper/*.zip
+*.exe
+*.apk
+*.jks
+key.properties
+.env

@@ -1,0 +1,6 @@
+{
+  "summary":  "Comprehensive implementation plan for Supplier Khata Analytics tab, 2-tier SupplierCardItem refactor, Universal Export Modal (PDF vs CSV), offline RFC 4180 CsvExportService, First-Run Store Mode Onboarding (Real Store vs Demo), sticky DemoModeBanner with one-tap clean wipe, and isolated MockDataSeeder for React web and Flutter/Android codebases.",
+  "updatedAt":  "2026-10-25T19:12:21.315423228Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
